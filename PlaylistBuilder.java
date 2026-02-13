@@ -64,10 +64,10 @@ public class PlaylistBuilder {
 
                 
                 if (songCount.containsKey(song)) {
-                    songCount.put(song, songCount.get(song) + 1);
+                    songCount.put(song, songCount.get(song) + 1); // if the song is already in the hash map add 1 to the count
                 }
                 else {
-                    songCount.put(song, 1);
+                    songCount.put(song, 1); // if it doesn't exist then put it in the hashmap
                 }
             }
         } catch (FileNotFoundException e) {
